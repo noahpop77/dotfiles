@@ -1,8 +1,8 @@
 {
 	"layer": "top",
-	"modules-left": ["custom/launcher", "backlight", "wireplumber"],
+	"modules-left": ["custom/launcher", "wireplumber"],
 	"modules-center": ["hyprland/workspaces"],
-	"modules-right": ["custom/face", "network", "cpu", "clock"],
+	"modules-right": [ "custom/keef", "custom/face", "network", "cpu", "clock"],
 	
   "wireplumber": {
     "tooltip": false,
@@ -67,7 +67,7 @@
 
   "cpu": {
       "interval": 15,
-      "format": "  {}%",
+      "format": "  {usage}%",
       "max-length": 10,
       "on-click":"ghostty -e htop"
   },
@@ -104,7 +104,6 @@
 
   "hyprland/workspaces": {
     "format": "{icon}",
-    "on-click": "activate",
     "all-outputs": true,
     "format-icons": {
       "1": "1",
@@ -121,11 +120,14 @@
     "active": "",
     "sort-by-number": true
   },
-
   "custom/face": {
     "format": "0_0",
     "tooltip": false,
-    "on-click": "mpv --volume=50 --no-video --no-terminal ~/.config/waybar/beep.mp3 >/dev/null 2>&1 &"
+    "on-click": "mpv --volume=75 --no-video --no-terminal ~/.config/waybar/beep.mp3 >/dev/null 2>&1 &"
+  },
+  "custom/keef": {
+    "format": ":^)))))))",
+    "tooltip": false,
+    "on-click": "mpv --volume=100 --no-video --no-terminal ~/.config/waybar/keef2.mp3 >/dev/null 2>&1 &"
   }
 }
-

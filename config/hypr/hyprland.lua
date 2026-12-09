@@ -65,6 +65,7 @@ local menu        = "wofi --show drun"
 hl.on("hyprland.start", function ()
   hl.exec_cmd(terminal)
   hl.exec_cmd("zen-browser")
+  hl.exec_cmd("solaar --window=hide") -- Makes it so that my Logitech G502 X Lightspeed side button works on boot
   hl.exec_cmd("waybar & hyprpaper & swaync & hypridle")
 end)
 
