@@ -11,6 +11,17 @@ so that I can take pretty screenshots.
 
 # INSANELY Useful Tools
 
+### mangadex-dl
+> Manda downloading tool
+
+A tool to download a single chapter or an entire manga from Mangadex. Saves the downloaded files to your home directory by default.
+
+The repo for this tool is at: https://github.com/mansuf/mangadex-downloader
+
+```
+~/.local/bin/mangadex-dl <URL>
+```
+
 ### openrgb
 > RGB PC controll
 
