@@ -284,12 +284,11 @@ local mainMod = "SUPER" -- Sets "Windows" key as main modifier
 -- Standard Lua wrapper table/function syntax
 -- Standard Lua wrapper syntax
 
-
-
-
-
+hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("matuwall"))
 hl.bind("HOME", hl.dsp.exec_cmd("hyprshot -m region --clipboard-only"))
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("hyprlock"))
+
+
 -----------------------
 
 -- Example binds, see https://wiki.hypr.land/Configuring/Basics/Binds/ for more
