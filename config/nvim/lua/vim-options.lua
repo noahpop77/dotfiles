@@ -17,6 +17,9 @@ vim.opt.number = true          -- Show absolute line number on current line
 vim.opt.relativenumber = true  -- Show relative numbers on other lines
 
 
+-- Shows the full lsp context line super easily. I LOVE THIS
+vim.keymap.set("n", "ee", vim.diagnostic.open_float, { desc = "Show full LSP diagnostic" })
+
 vim.keymap.set("n", "<C-d>", "<C-d>zz")
 vim.keymap.set("n", "<C-u>", "<C-u>zz")
 
