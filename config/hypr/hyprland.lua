@@ -64,9 +64,15 @@ local menu        = "wofi --show drun"
 
 hl.on("hyprland.start", function ()
   hl.exec_cmd(terminal)
-  hl.exec_cmd("zen-browser")
   hl.exec_cmd("solaar --window=hide") -- Makes it so that my Logitech G502 X Lightspeed side button works on boot
-  hl.exec_cmd("waybar & hyprpaper & swaync & hypridle")
+  hl.exec_cmd("zen-browser")
+
+  -- Both are wallpaper managers, hyprpaper is the standard hyprland wallpaper manager
+  -- but it doesnt play well with matuwall which is a wallpaper switcher i want to use
+  -- hl.exec_cmd("hyprpaper")
+  hl.exec_cmd("awww-daemon")    
+  
+  hl.exec_cmd("waybar & swaync & hypridle")
 end)
 
 -------------------------------
