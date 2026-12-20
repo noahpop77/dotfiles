@@ -1,8 +1,8 @@
 {
 	"layer": "top",
-	"modules-left": ["custom/launcher", "wireplumber"],
+	"modules-left": ["custom/launcher", "custom/awoo", "custom/keef", "custom/face"],
 	"modules-center": ["hyprland/workspaces"],
-	"modules-right": [ "custom/keef", "custom/face", "network", "cpu", "clock"],
+	"modules-right": [ "wireplumber", "network", "cpu", "clock"],
 	
   "wireplumber": {
     "tooltip": false,
