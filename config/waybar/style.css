@@ -37,6 +37,19 @@ window#waybar.hidden {
   /* background: #fb4934; */
 }
 
+#custom-awoo {
+  margin-top: 6px;
+  margin-left: 8px;
+  padding-left: 10px;
+  padding-right: 10px;
+  margin-bottom: 0px;
+  border-radius: 10px;
+  transition: none;
+  color: #e6e6e6;
+  background: #1a1a1a;
+  /* background: #fb4934; */
+}
+
 #custom-keef {
   margin-top: 6px;
   margin-left: 8px;
@@ -119,7 +132,8 @@ window#waybar.hidden {
   border-radius: 10px;
   transition: none;
   color: #161320;
-  background: #fb4934;
+  background: #ff5c6c;
+  /* background: #fb4934; */
   /*default: background: #bd93f9;*/
 }
 
@@ -132,7 +146,8 @@ window#waybar.hidden {
   border-radius: 10px;
   transition: none;
   color: #1a1826;
-  background: #fae3b0;
+  background: #c965f7;
+  /* background: #fae3b0; */
 }
 
 #battery {
@@ -186,7 +201,8 @@ window#waybar.hidden {
   border-radius: 10px;
   transition: none;
   color: #161320;
-  background: #8ec07c;
+  background: #89d3e8;
+  /* background: #8ec07c; */
   /*default: background: #abe9b3; */
 }
 
@@ -212,7 +228,8 @@ window#waybar.hidden {
   border-radius: 10px;
   transition: none;
   color: #161320;
-  background: #b8bb26;
+  background: #ffa75e;
+  /* background: #b8bb26; */
   /*default: background: #96cdfb; */
 }
 
@@ -240,3 +257,4 @@ window#waybar.hidden {
   color: #161320;
   background: #f2cdcd;
 }
+
