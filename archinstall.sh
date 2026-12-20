@@ -65,6 +65,7 @@ sudo pacman -S --needed --noconfirm \
     dmidecode \
     openbsd-netcat \
     libguestfs \
+    matuwall \      # Wallpaper switcher
     spice-gtk \
     mpv \
     dunst
