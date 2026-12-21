@@ -68,9 +68,21 @@ return {
                 severity_sort = true,
             })
 
-            vim.keymap.set('n', 'K', vim.lsp.buf.hover, {})
-            vim.keymap.set('n', 'gd', vim.lsp.buf.definition, {})
-            vim.keymap.set({'n', 'v'}, 'CA', vim.lsp.buf.code_action, {} )
+            vim.api.nvim_set_hl(0, "LspHover", { bg = "#282828", fg = "#ebdbb2" })
+            vim.api.nvim_set_hl(0, "LspHoverBorder", { bg = "#282828", fg = "#fabd2f" })
+
+            vim.keymap.set("n", "K", function()
+              local _, win = vim.lsp.buf.hover({ border = "rounded" })
+              if win then
+                vim.wo[win].winblend = 0
+                vim.wo[win].winhighlight = "NormalFloat:LspHover,FloatBorder:LspHoverBorder"
+              end
+            end)
+
+            -- vim.keymap.set('n', 'K', vim.lsp.buf.hover, {})                 -- Shows info of hovered text
+            vim.keymap.set('n', 'gd', vim.lsp.buf.definition, {})           -- Go to definition
+            vim.keymap.set({'n', 'v'}, 'CA', vim.lsp.buf.code_action, {} )  -- Code Action
         end,
     },
 }
+
