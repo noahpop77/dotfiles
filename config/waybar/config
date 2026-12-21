@@ -53,18 +53,14 @@
       "format-alt": "{icon} {time}",
       "format-icons": ["", "", "", "", ""]
   },
+  
   "clock": {
     "tooltip": false,
     "format": "{:%m-%d-%Y - %I:%M %p}",
-    "format-alt": "{:%m-%d-%Y - %H:%M}"
+    "format-alt": "{:%A %B %d %Y}"
   },
 
-  // "clock": {
-  //     "tooltip": false,
-  //     "format": "{:%m-%d-%Y - %H:%M}",
-  // },
-  //
-
+  
   "cpu": {
       "interval": 15,
       "format": "  {usage}%",
