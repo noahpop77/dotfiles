@@ -3,6 +3,7 @@ window {
     border-radius: 10px;
     background-color: rgba(30, 30, 30, 0.75); /* Optional: Gruvbox-dark background */
     color: #ebdbb2;
+    border: 3px solid #000000;
 }
 
 #input {
@@ -52,7 +53,10 @@ window {
 
 #entry:selected {
 	border: 10px;
+    outline: none;
 	border-radius: 10px;
-	background-color: rgba(214, 93, 14, 0.8); /* Highlight selected entry in orange */
-	color: #282828;
+	background-color: rgba(117, 117, 117, 0.8); 
+	/* background-color: rgba(214, 93, 14, 0.8); /* Highlight selected entry in orange */ */
+    color: #282828;
 }
+

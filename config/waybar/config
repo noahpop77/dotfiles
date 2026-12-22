@@ -53,14 +53,18 @@
       "format-alt": "{icon} {time}",
       "format-icons": ["", "", "", "", ""]
   },
-  
   "clock": {
     "tooltip": false,
-    "format": "{:%m-%d-%Y - %I:%M %p}",
-    "format-alt": "{:%A %B %d %Y}"
+    "format": "{:%A %B %d %Y - %I:%M %p}",
+    "format-alt": "{:%m-%d-%Y - %I:%M %p}",
   },
 
-  
+  // "clock": {
+  //     "tooltip": false,
+  //     "format": "{:%m-%d-%Y - %H:%M}",
+  // },
+  //
+
   "cpu": {
       "interval": 15,
       "format": "  {usage}%",
@@ -94,6 +98,7 @@
   "custom/launcher":{
       "format": " ",
       "on-click": "wofi",
+      "tooltip": false
       // "on-click-right": "killall rofi"
   },
 
@@ -121,9 +126,15 @@
     "tooltip": false,
     "on-click": "mpv --volume=75 --no-video --no-terminal ~/.config/waybar/beep.mp3 >/dev/null 2>&1 &"
   },
+  "custom/awoo": {
+    "format": "UwU",
+    "tooltip": false,
+    "on-click": "mpv --volume=100 --no-video --no-terminal ~/.config/waybar/awoo.mp3 >/dev/null 2>&1 &"
+  },
   "custom/keef": {
     "format": ":^)))))))",
     "tooltip": false,
     "on-click": "mpv --volume=100 --no-video --no-terminal ~/.config/waybar/keef2.mp3 >/dev/null 2>&1 &"
   }
 }
+
