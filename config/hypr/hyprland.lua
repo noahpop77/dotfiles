@@ -42,6 +42,7 @@ hl.monitor({
 local terminal    = "ghostty"
 local fileManager = "nautilus"
 local menu        = "wofi --show drun"
+local help        = "ghostty -e zdrive"
 -- local menu        = "rofi -show drun"    -- My alternate launcher with different theme
 
 -- local menu        = "hyprlauncher"
@@ -55,23 +56,24 @@ local menu        = "wofi --show drun"
 
 -- Autostart necessary processes (like notifications daemons, status bars, etc.)
 -- Or execute your favorite apps at launch like this:
---
--- hl.on("hyprland.start", function () 
---   hl.exec_cmd(terminal)
---   hl.exec_cmd("nm-applet")
---   hl.exec_cmd("waybar & hyprpaper & firefox")
--- end)
 
 hl.on("hyprland.start", function ()
-  hl.exec_cmd(terminal)
-  hl.exec_cmd("solaar --window=hide") -- Makes it so that my Logitech G502 X Lightspeed side button works on boot
+  -- Workspace 1 ===============================================================
   hl.exec_cmd("zen-browser")
-
-  -- Both are wallpaper managers, hyprpaper is the standard hyprland wallpaper manager
-  -- but it doesnt play well with matuwall which is a wallpaper switcher i want to use
-  -- hl.exec_cmd("hyprpaper")
-  hl.exec_cmd("awww-daemon")    
   
+  -- Workspace 2 ===============================================================
+
+  -- Workspace 3 ===============================================================
+
+  -- Workspace 4 ===============================================================
+  
+  -- Background ================================================================
+
+  -- hyprpaper & awww are wallpaper managers. hyprpaper is the usual hyprland wallpaper manager
+  -- but it doesnt play well with matuwall which is a wallpaper switcher i want to use
+  -- hl.exec_cmd("hyprpaper") hl.exec_cmd("waybar & swaync & hypridle")
+  hl.exec_cmd("awww-daemon")
+  hl.exec_cmd("solaar --window=hide") -- Makes it so that my Logitech G502 X Lightspeed side button works on boot
   hl.exec_cmd("waybar & swaync & hypridle")
 end)
 
@@ -83,7 +85,7 @@ end)
 
 hl.env("XCURSOR_SIZE", "24")
 hl.env("HYPRCURSOR_SIZE", "24")
-
+hl.env("QT_QPA_PLATFORMTHEME", "xdgdesktopportal")
 
 -----------------------
 ----- PERMISSIONS -----
@@ -98,7 +100,12 @@ hl.env("HYPRCURSOR_SIZE", "24")
 --     enforce_permissions = true,
 --   },
 -- })
-
+hl.config({
+    ecosystem = {
+        no_donation_nag = true,
+        no_update_news = true,
+    },
+})
 -- hl.permission("/usr/(bin|local/bin)/grim", "screencopy", "allow")
 -- hl.permission("/usr/(lib|libexec|lib64)/xdg-desktop-portal-hyprland", "screencopy", "allow")
 -- hl.permission("/usr/(bin|local/bin)/hyprpm", "plugin", "allow")
@@ -290,9 +297,14 @@ local mainMod = "SUPER" -- Sets "Windows" key as main modifier
 -- Standard Lua wrapper table/function syntax
 -- Standard Lua wrapper syntax
 
-hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("matuwall"))
-hl.bind("HOME", hl.dsp.exec_cmd("hyprshot -m region --clipboard-only"))
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("hyprlock"))
+hl.bind("HOME", hl.dsp.exec_cmd("hyprshot -m region --clipboard-only"))
+hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("matuwall"))
+
+
+hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(help))
+
+
 
 
 -----------------------
@@ -398,3 +410,4 @@ hl.window_rule({
     move  = "20 monitor_h-120",
     float = true,
 })
+
